@@ -3,3 +3,6 @@ node_modules/
 .env.test
 .expo/
 dist/
+
+# The built demo needs its icon fonts, which live in a folder with this name
+!demo/assets/node_modules/

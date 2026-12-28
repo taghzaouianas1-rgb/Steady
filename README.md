@@ -2,6 +2,11 @@
 
 A calm 30-day habit and accountability app.
 
+**Live demo:** https://taghzaouianas1-rgb.github.io/Steady/
+
+The demo runs only in the browser with sample data. It has no server and no accounts.
+To update it after changing the app: `cd mobile`, `npm run demo`, then commit and push.
+
 - `mobile/`: React Native + Expo (SDK 58), JavaScript, Expo Router, StyleSheet, React Context
 - `server/`: Node.js + Express REST API, MySQL 8
 
